@@ -8,6 +8,5 @@ listing:
   categories: true
   fields: [date, title, description, categories]
   page-size: 10
-draft: true
 ---
 
