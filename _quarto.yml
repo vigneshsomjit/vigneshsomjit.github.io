@@ -8,10 +8,11 @@ website:
 
   navbar:
     tools:
-      - toggle-appearance: true  
-    right: 
-       - href: blog/blog-index.qmd
-         text: Blog
+      - toggle-appearance: true
+    # Blog tab hidden while all posts are drafts. Uncomment to restore.
+    # right:
+    #    - href: blog/blog-index.qmd
+    #      text: Blog
 
   page-footer:
     left: |
