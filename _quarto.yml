@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - files/
 
 website:
   title: "Vignesh Somjit"
@@ -9,10 +11,12 @@ website:
   navbar:
     tools:
       - toggle-appearance: true
+    right:
+      - href: notes.qmd
+        text: Notes
     # Blog tab hidden while all posts are drafts. Uncomment to restore.
-    # right:
-    #    - href: blog/blog-index.qmd
-    #      text: Blog
+    #   - href: blog/blog-index.qmd
+    #     text: Blog
 
   page-footer:
     left: |

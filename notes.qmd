@@ -1,0 +1,7 @@
+---
+title: "Notes"
+toc: false
+---
+
+Notes on the Chen, Hong, and Tamer (2005) Estimator, April 2026 [[PDF](files/notes/cht-notes.pdf)]
+<br><span class="text-muted">Estimating a linear model with a latent regressor by recasting the CHT (2005) estimator as weighted least squares.</span>
