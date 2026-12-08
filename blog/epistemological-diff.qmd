@@ -4,6 +4,7 @@ description: "Why the same regression equation can mean different things in stat
 date: today
 categories: [Linear-Regression, Structural-Econometrics]
 reference-location: margin
+draft: true
 ---
 
 ## The Statistical Interpretation  
