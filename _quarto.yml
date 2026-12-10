@@ -12,6 +12,8 @@ website:
     tools:
       - toggle-appearance: true
     right:
+      - href: index.qmd
+        text: Home
       - href: working-papers.qmd
         text: Working Papers
       - href: notes.qmd
