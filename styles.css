@@ -58,3 +58,29 @@ figcaption.quarto-float-caption {
   margin: 1em 0;
 }
 
+/* Working Papers page */
+.paper {
+  margin-bottom: 2rem;
+}
+
+.paper-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 0.15rem;
+}
+
+.paper-status {
+  margin-bottom: 0.35rem;
+}
+
+.paper-abstract summary {
+  cursor: pointer;
+  width: fit-content;
+}
+
+.paper-abstract p {
+  margin: 0.5rem 0 0 1.25rem;
+  font-size: 0.95rem;
+  color: var(--bs-secondary-color);
+  text-align: justify;
+}

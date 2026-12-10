@@ -12,6 +12,8 @@ website:
     tools:
       - toggle-appearance: true
     right:
+      - href: working-papers.qmd
+        text: Working Papers
       - href: notes.qmd
         text: Notes
     # Blog tab hidden while all posts are drafts. Uncomment to restore.

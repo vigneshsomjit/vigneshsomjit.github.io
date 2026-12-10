@@ -1,0 +1,15 @@
+---
+title: "Working Papers"
+toc: false
+---
+
+<!-- To add a paper, copy one <div class="paper"> block and edit it. -->
+
+<div class="paper">
+<div class="paper-title">College Establishment and Intergenerational Mobility: Evidence from Historical Site-Selection Experiments</div>
+<div class="paper-status"><span class="text-muted">In Progress</span> [<a href="files/papers/colleges-mobility.pdf" target="_blank" rel="noopener">Paper</a>]</div>
+<details class="paper-abstract">
+<summary>Abstract</summary>
+<p>Can place-based investments improve economic mobility? I study the establishment of U.S. colleges between 1869 and 1910 using 32 site-selection experiments, in which a college was assigned as good as randomly to one of a few finalist counties. I link about 1.5 million children observed with their fathers in the 1850–1910 full-count censuses to their adult records through 1940. I then measure relative mobility by the rank-rank slope of children’s adult occupational and neighborhood status on their father’s occupational status. I compare how this slope changes from cohorts too old to have been affected by the college to cohorts young enough to have grown up with it, in winner counties relative to their runners-up. A pooled specification, which compares each winner with the finalists of all experiments, suggests that college establishment lowered mobility, raising the slope for neighborhood status by 0.140 and the slopes for occupational status by 0.06 to 0.09. However, a placebo test shows that the runner-up counties, which did not receive a college, saw increases of similar size. The pooled estimates therefore largely reflect changes shared by an experiment’s finalists rather than the effects of college establishment. When each winner is compared only with its own runners-up, the neighborhood estimate falls to −0.011 (s.e. 0.046), and the occupational estimates either shrink toward zero or are no longer statistically significant.</p>
+</details>
+</div>
